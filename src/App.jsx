@@ -73,7 +73,7 @@ const App = () => {
 
     try {
       // RULE 1: Ruta estricta para almacenamiento público
-      const leadsRef = collection(db, 'artifacts', appId, 'public', 'data', 'leads');
+      const leadsRef = collection(db,'leads');
       await addDoc(leadsRef, data);
       setSubmitted(true);
     } catch (err) {
